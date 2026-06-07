@@ -1,0 +1,24 @@
+export class Loans {
+  bankId: number = 0
+  bankName: string = ''
+  bankPhone: string = ''
+  introduce: string = ''
+  combinationIdnum1: string = ''
+  combinationIdnum2: string = ''
+  combinationName1: string = ''
+  combinationName2: string = ''
+  combinationPhone1: string = ''
+  combinationPhone2: string = ''
+  createTime: string = ''
+  fileInfo: string = ''
+  financeId: number = 0
+  idNum: string = ''
+  money: number = 0
+  ownName: string = ''
+  phone: string = ''
+  rate: number = 0
+  realName: string = ''
+  repayment: string = ''
+  status: number = 0
+  updateTime: string = ''
+}
