@@ -137,7 +137,3 @@ API 文档地址：`http://localhost:8080/swagger-ui.html`
 Apache-2.0 license
 
 ---
-
-# Icon
-
-![app_icon](E:\rongxiaotong\nmsy\AppScope\resources\base\media\app_icon.png)
